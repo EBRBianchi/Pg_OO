@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class Quadrado {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner (System.in);
+        int [] numeros = new int[10];
+
+        System.out.println("Cite um numero:");
+        for (int i = 0; i < 10; i++) {
+            System.out.print ("Numero" + (i + 1) + ":");
+            numeros[i] = scanner.nextInt();
+        }
+
+        System.out.println("\nQuadrados dos números:");
+        for (int numero : numeros) {
+            int quadrado = numero * numero;
+            System.out.println("O quadrado de " + numero + " é: " + quadrado);
+
+    }
+    scanner.close();}
+}
+
